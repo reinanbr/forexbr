@@ -1,0 +1,62 @@
+{
+  "name": "awesomeapi-forex",
+  "version": "1.0.0",
+  "description": "Biblioteca JavaScript/TypeScript para conversão de moedas usando AwesomeAPI brasileira - Gratuita e sem necessidade de API key",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "prepublishOnly": "npm run build",
+    "lint": "tsc --noEmit",
+    "example": "ts-node --project tsconfig.example.json example.ts"
+  },
+  "keywords": [
+    "forex",
+    "currency",
+    "exchange rates",
+    "conversion",
+    "moeda",
+    "cambio",
+    "cotacao",
+    "brasil",
+    "awesomeapi",
+    "brl",
+    "real brasileiro",
+    "gratuito",
+    "free"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "dotenv": "^16.3.0",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seu-usuario/forexbr"
+  }
+}

@@ -1,0 +1,54 @@
+# Arquivos de desenvolvimento
+src/
+tests/
+coverage/
+*.test.ts
+*.spec.ts
+
+# Configuração
+tsconfig.json
+tsconfig.example.json
+jest.config.js
+.eslintrc*
+.prettierrc*
+
+# Documentação de desenvolvimento
+CONTRIBUTING.md
+PUBLISH.md
+QUICKSTART.md
+.env.example
+
+# Exemplos
+example.ts
+examples/
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Outros
+node_modules/
+.env
+.env.local
+*.tgz
